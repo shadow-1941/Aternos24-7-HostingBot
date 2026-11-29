@@ -6,9 +6,9 @@
     "type": "offline"
   },
   "server": {
-    "ip": "your.server.ip",
-    "port": 25565,
-    "version": "",
+    "ip": "Shadow1941smp-LuVE.aternos.me ",
+    "port":20408 ,
+    "version": "266.3",
     "try-creative": false
   },
   "position": {
